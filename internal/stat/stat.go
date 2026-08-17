@@ -138,7 +138,7 @@ func ChiSquareUpperTail(x float64, df int) (float64, error) {
 	if x == 0 {
 		return 1, nil
 	}
-	return GammaQ(float64(df), x/2)
+	return GammaQ(float64(df)/2, x/2)
 }
 
 // NormalQuantile is the value below which a standard normal variate falls with
