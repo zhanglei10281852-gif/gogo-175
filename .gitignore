@@ -1,0 +1,6 @@
+rimweight
+rimweight.exe
+probe.exe
+/out/
+*.test
+.cache/
